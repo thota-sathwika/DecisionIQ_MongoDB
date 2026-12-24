@@ -1,1 +1,143 @@
-
+{
+  "database": "MongoDB Atlas",
+  "source": "Observed schema; not an enforced validator",
+  "collections": [
+    {
+      "name": "business_profiles",
+      "source": "live documents",
+      "fields": {
+        "_id": "string",
+        "context": "string",
+        "country": "string",
+        "createdAt": "date",
+        "currency": "string",
+        "isSample": "boolean",
+        "name": "string",
+        "period": "string",
+        "sector": "string",
+        "slug": "string",
+        "updatedAt": "date"
+      }
+    },
+    {
+      "name": "scenarios",
+      "source": "live documents",
+      "fields": {
+        "_id": "string",
+        "assumptions": "string",
+        "copiedFromId": "string",
+        "createdAt": "date",
+        "description": "string",
+        "inputs": "document",
+        "inputs.baselineUnits": "integer",
+        "inputs.budget": "integer",
+        "inputs.businessName": "string",
+        "inputs.context": "string",
+        "inputs.country": "string",
+        "inputs.currency": "string",
+        "inputs.demandBest": "integer",
+        "inputs.demandExpected": "integer",
+        "inputs.demandWorst": "integer",
+        "inputs.fixedCosts": "integer",
+        "inputs.holdingCost": [
+          "double",
+          "integer"
+        ],
+        "inputs.inventory": "integer",
+        "inputs.period": "string",
+        "inputs.price": [
+          "double",
+          "integer"
+        ],
+        "inputs.restock": "integer",
+        "inputs.sector": "string",
+        "inputs.variableCost": [
+          "double",
+          "integer"
+        ],
+        "isSample": "boolean",
+        "key": "string",
+        "name": "string",
+        "previousVersionId": "string",
+        "profileId": "string",
+        "rootId": "string",
+        "searchText": "string",
+        "updatedAt": "date",
+        "version": "integer"
+      }
+    },
+    {
+      "name": "simulations",
+      "source": "live documents",
+      "fields": {
+        "_id": "string",
+        "analystAnswer": "string",
+        "analystAnswerAt": "string",
+        "analystAnswerTruncated": "boolean",
+        "bestBreakEven": [
+          "double",
+          "integer"
+        ],
+        "bestExpenses": "integer",
+        "bestMargin": "double",
+        "bestProfit": "integer",
+        "bestRevenue": "integer",
+        "country": "string",
+        "createdAt": "date",
+        "currency": "string",
+        "expectedBreakEven": [
+          "double",
+          "integer"
+        ],
+        "expectedExpenses": "integer",
+        "expectedImpact": "integer",
+        "expectedMargin": "double",
+        "expectedProfit": "integer",
+        "expectedRevenue": "integer",
+        "heatmap": [
+          "array",
+          "array<double>",
+          "array<integer>"
+        ],
+        "heatMode": "string",
+        "heatXCount": "integer",
+        "heatXMin": [
+          "double",
+          "integer"
+        ],
+        "heatXStep": [
+          "double",
+          "integer"
+        ],
+        "heatYCount": "integer",
+        "heatYMin": "integer",
+        "heatYStep": "integer",
+        "indicator": "string",
+        "isSample": "boolean",
+        "kind": "string",
+        "label": "string",
+        "period": "string",
+        "profileCurrency": "string",
+        "profileId": "string",
+        "recordType": "string",
+        "scenarioId": "string",
+        "sector": "string",
+        "sourceDate": "string",
+        "sourceUrl": "string",
+        "updatedAt": "date",
+        "value": [
+          "double",
+          "integer"
+        ],
+        "worstBreakEven": [
+          "double",
+          "integer"
+        ],
+        "worstExpenses": "integer",
+        "worstMargin": "double",
+        "worstProfit": "integer",
+        "worstRevenue": "integer"
+      }
+    }
+  ]
+}
